@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+#answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.answerBtn, #nextBtn {
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#feedback {
+  font-weight: bold;
+  min-height: 24px;
+}
